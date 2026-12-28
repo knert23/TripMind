@@ -1,0 +1,44 @@
+{
+  "search_parameters": {
+    "currency": "USD",
+    "check_in_date": "2027-06-10",
+    "check_out_date": "2027-06-17",
+    "adults": 2
+  },
+  "properties": [
+    {
+      "id": "fixture-apartment-a3",
+      "title": "Fixture Apartment A3",
+      "type": "Entire rental unit",
+      "rating": 4.5,
+      "price": {
+        "extracted_total_with_taxes": 363.9
+      }
+    },
+    {
+      "id": "fixture-room",
+      "title": "Fixture Room",
+      "type": "Private room",
+      "price": {
+        "extracted_total_with_taxes": 250
+      }
+    },
+    {
+      "id": "fixture-apartment-shifted",
+      "title": "Fixture Shifted Apartment",
+      "type": "Entire rental unit",
+      "check_in_date": "2027-06-11",
+      "price": {
+        "extracted_total_with_taxes": 270
+      }
+    },
+    {
+      "id": "fixture-apartment-no-tax-total",
+      "title": "Fixture Apartment Unconfirmed",
+      "type": "Entire rental unit",
+      "price": {
+        "extracted_total_price": 290
+      }
+    }
+  ]
+}

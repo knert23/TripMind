@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>TripMind · Планирование поездки</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="offline.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="shell bar">
+      <a class="logo" href="#search" aria-label="TripMind, к поиску">
+        <svg viewBox="0 0 46 42" aria-hidden="true">
+          <path d="M3 17 42 3 30 39 20 27 11 32 13 22Z" fill="#f77943" stroke="#f77943" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M11 32 16 20 42 3 21 25Z" fill="#b64926"/>
+          <path d="M3 17 42 3 16 20 11 32 12 22Z" fill="#ff9b60"/>
+          <path d="M11 32 15 21 42 3 20 24 11 32Z" fill="#fff"/>
+          <path d="M11 32 20 24 22 29Z" fill="#c64b20"/>
+        </svg>TripMind
+      </a>
+      <nav aria-label="Главное меню">
+        <a href="#search" id="planLink">Планирование</a>
+        <a href="#saved" id="savedLink"><i data-icon="bookmark"></i>Мои поездки<span id="counter" hidden></span></a>
+      </nav>
+      <button class="help" data-do="help" title="Как это работает?" aria-label="Как это работает?"><i data-icon="help"></i></button>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <section id="search" class="view">
+      <div class="hero">
+        <div>
+          <h1>Куда поедем<span>?</span></h1>
+          <p>Опишите поездку своими словами. Подберём перелёт, жильё и маршрут для прогулок.</p>
+        </div>
+        <img src="assets/istanbul.svg" alt="" width="620" height="300">
+      </div>
+      <form id="planner">
+        <div class="request">
+          <i data-icon="spark"></i>
+          <textarea id="prompt" required maxlength="500" rows="2" aria-label="Описание поездки" placeholder="Откуда и куда летим? Что хочется увидеть?">Из Москвы в Стамбул. Хочу погулять по Старому городу и увидеть Айя-Софию.</textarea>
+          <button type="button" data-do="clear" title="Очистить запрос" aria-label="Очистить запрос"><i data-icon="x"></i></button>
+        </div>
+        <div class="controls">
+          <button type="button" data-do="dates"><i data-icon="calendar"></i><span id="datesLabel"></span><i data-icon="down"></i></button>
+          <button type="button" data-do="people"><i data-icon="people"></i><span id="peopleLabel"></span><i data-icon="down"></i></button>
+          <button type="button" data-do="budget"><i data-icon="wallet"></i><span id="budgetLabel"></span><i data-icon="down"></i></button>
+          <button type="submit" class="primary">Подобрать поездку<i data-icon="arrow"></i></button>
+        </div>
+      </form>
+      <div class="pref">
+        <span>Жильё</span>
+        <div class="choice" role="group" aria-label="Тип жилья">
+          <button data-stay="all" aria-pressed="true">Любое</button>
+          <button data-stay="hotel" aria-pressed="false"><i data-icon="bed"></i>Отель</button>
+          <button data-stay="apartment" aria-pressed="false"><i data-icon="home"></i>Квартира</button>
+        </div>
+      </div>
+    </section>
+    <section id="results" class="view nested" hidden></section>
+    <section id="route" class="view nested" hidden></section>
+    <section id="saved" class="view nested" hidden></section>
+  </main>
+  <footer class="shell"><span><i data-icon="info"></i>Демоверсия · Москва — Стамбул · Цены на 20.12.2026</span></footer>
+  <dialog id="editor" aria-labelledby="dialogTitle"></dialog>
+  <div role="status" id="notice" hidden></div>
+  <noscript>Чтобы открыть интерактивный макет, включите JavaScript.</noscript>
+</body>
+</html>

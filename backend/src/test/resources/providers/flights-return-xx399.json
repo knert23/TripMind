@@ -1,0 +1,28 @@
+{
+  "search_parameters": {
+    "currency": "USD",
+    "outbound_date": "2027-06-10",
+    "return_date": "2027-06-17"
+  },
+  "best_flights": [
+    {
+      "price": 820,
+      "flights": [
+        {
+          "flight_number": "XX 400",
+          "airline": "Fixture Air",
+          "departure_airport": {
+            "id": "IST",
+            "date": "2027-06-17",
+            "time": "10:00"
+          },
+          "arrival_airport": {
+            "id": "SVO",
+            "date": "2027-06-17",
+            "time": "14:15"
+          }
+        }
+      ]
+    }
+  ]
+}

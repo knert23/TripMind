@@ -1,0 +1,11 @@
+.agent-cards { display:grid; gap:12px; margin-block:12px; min-width:0; overflow-wrap:anywhere }
+.agent-card { display:grid; gap:10px; background:white; border:1px solid var(--line); padding:16px; border-radius:16px; min-width:0 }
+.agent-card mark { background:#fff1d3; color:#694600; padding:4px 9px; border-radius:6px; width:fit-content; font-size:.85rem }
+.agent-row,.agent-status { display:flex; gap:12px; align-items:center; justify-content:space-between; flex-wrap:wrap }
+.agent-row { border-top:1px solid var(--line); padding-top:10px }
+.agent-row strong { text-align:right; font-variant-numeric:tabular-nums }
+.agent-card small { display:block; color:var(--muted); font-weight:400 }
+.agent-card button,.agent-status button { cursor:pointer; border:0; border-radius:10px; padding:9px 12px; color:#006860; background:#e9f6f3; text-align:left }
+.agent-card button[aria-pressed=true] { color:white; background:#006860 }
+.agent-card svg { max-width:100%; height:auto }
+.agent-status { padding:10px; color:#006860 }

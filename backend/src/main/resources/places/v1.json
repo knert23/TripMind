@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "countries": [
+    {
+      "code": "RU",
+      "aliases": [
+        "Россия",
+        "Россию",
+        "России",
+        "Russia"
+      ]
+    },
+    {
+      "code": "TR",
+      "aliases": [
+        "Турция",
+        "Турцию",
+        "Турции",
+        "Turkey",
+        "Türkiye",
+        "Turkiye"
+      ]
+    },
+    {
+      "code": "VN",
+      "aliases": [
+        "Вьетнам",
+        "Вьетнама",
+        "Вьетнаме",
+        "Вьетнамом",
+        "Вьетнаму",
+        "Vietnam",
+        "Viet Nam",
+        "Việt Nam"
+      ]
+    }
+  ],
+  "cities": [
+    {
+      "id": "RU:MOW",
+      "name": "Москва",
+      "countryCode": "RU",
+      "airportCodes": [
+        "SVO",
+        "DME",
+        "VKO",
+        "ZIA"
+      ],
+      "timeZone": "Europe/Moscow",
+      "center": [
+        37.61781,
+        55.75204
+      ],
+      "aliases": [
+        "Москва",
+        "Москвы",
+        "Москву",
+        "Moscow",
+        "Moskva"
+      ]
+    },
+    {
+      "id": "TR:IST",
+      "name": "Стамбул",
+      "countryCode": "TR",
+      "airportCodes": [
+        "IST",
+        "SAW"
+      ],
+      "timeZone": "Europe/Istanbul",
+      "center": [
+        28.94966,
+        41.01384
+      ],
+      "aliases": [
+        "Стамбул",
+        "Стамбула",
+        "Стамбуле",
+        "Istanbul",
+        "İstanbul"
+      ]
+    },
+    {
+      "id": "TR:AYT",
+      "name": "Анталья",
+      "countryCode": "TR",
+      "airportCodes": [
+        "AYT"
+      ],
+      "timeZone": "Europe/Istanbul",
+      "center": [
+        30.69556,
+        36.90812
+      ],
+      "aliases": [
+        "Анталья",
+        "Анталью",
+        "Антальи",
+        "Анталия",
+        "Анталию",
+        "Antalya"
+      ]
+    },
+    {
+      "id": "RU:PEE",
+      "name": "Пермь",
+      "countryCode": "RU",
+      "airportCodes": [
+        "PEE"
+      ],
+      "timeZone": "Asia/Yekaterinburg",
+      "center": [
+        56.25017,
+        58.01046
+      ],
+      "aliases": [
+        "Пермь",
+        "Перми",
+        "Пермью",
+        "Perm"
+      ]
+    },
+    {
+      "id": "VN:HAN",
+      "name": "Ханой",
+      "countryCode": "VN",
+      "airportCodes": [
+        "HAN"
+      ],
+      "timeZone": "Asia/Bangkok",
+      "center": [
+        105.84117,
+        21.0245
+      ],
+      "aliases": [
+        "Ханой",
+        "Ханоя",
+        "Ханое",
+        "Hanoi",
+        "Ha Noi",
+        "Hà Nội"
+      ]
+    },
+    {
+      "id": "VN:SGN",
+      "name": "Хошимин",
+      "countryCode": "VN",
+      "airportCodes": [
+        "SGN"
+      ],
+      "timeZone": "Asia/Ho_Chi_Minh",
+      "center": [
+        106.62965,
+        10.82302
+      ],
+      "aliases": [
+        "Хошимин",
+        "Хошимина",
+        "Хошимине",
+        "Сайгон",
+        "Сайгона",
+        "Сайгоне",
+        "Ho Chi Minh City",
+        "Ho Chi Minh",
+        "Saigon",
+        "Sài Gòn",
+        "Thành phố Hồ Chí Minh"
+      ]
+    },
+    {
+      "id": "VN:DAD",
+      "name": "Дананг",
+      "countryCode": "VN",
+      "airportCodes": [
+        "DAD"
+      ],
+      "timeZone": "Asia/Ho_Chi_Minh",
+      "center": [
+        108.22083,
+        16.06778
+      ],
+      "aliases": [
+        "Дананг",
+        "Дананга",
+        "Дананге",
+        "Да Нанг",
+        "Da Nang",
+        "Danang",
+        "Đà Nẵng"
+      ]
+    },
+    {
+      "id": "VN:NHA",
+      "name": "Нячанг",
+      "countryCode": "VN",
+      "airportCodes": [
+        "CXR"
+      ],
+      "timeZone": "Asia/Ho_Chi_Minh",
+      "center": [
+        109.19432,
+        12.24507
+      ],
+      "aliases": [
+        "Нячанг",
+        "Нячанга",
+        "Нячанге",
+        "Ня Чанг",
+        "Nha Trang",
+        "Nhatrang"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+.walk-view { display: grid; gap: 14px }
+.walk-view .subtitle, .walk-view h2 { margin: 8px 0 }
+.walk-plan { margin: 0; max-width: 700px }
+.walk-plan svg { display: block; width: 100%; height: auto; overflow: visible }
+.walk-plan figcaption { color: var(--muted); font-size: .92rem; margin-top: 7px }
+.walk-plan-background { fill: #e4efed }
+.walk-route-line { fill: none; stroke: #006963; stroke-linejoin: round; stroke-linecap: round; stroke-width: 4 }
+.walk-stop-marker { cursor: pointer }
+.walk-stop-marker circle { fill: #064d48; stroke: white; stroke-width: 2 }
+.walk-stop-marker text { fill: white; font-size: 12px; font-weight: 700 }
+.walk-stop-marker-current circle { fill: #883d24; stroke: #fff; stroke-width: 4 }
+.walk-metrics { display: flex; gap: 8px 18px; flex-wrap: wrap; margin: 0 }
+.walk-metrics span { color: var(--muted) }
+.walk-warnings, .walk-weather-list { padding-inline-start: 20px; margin: 0 }
+.walk-stops { padding: 0; list-style: none; display: grid; gap: 5px; margin: 0 }
+.walk-stop-button { display: flex; align-items: center; justify-content: flex-start; gap: 10px; padding: 6px 8px 6px 0;
+  border: 1px solid transparent; border-radius: 8px; background: transparent; color: var(--ink); text-align: left;
+  font: inherit; cursor: pointer; max-width: 100%; overflow-wrap: anywhere }
+.walk-stop-button[aria-pressed="true"] { border-color: #006963; background: #eef7f5 }
+.walk-stop-number { color: white; background: #064d48; border-radius: 50%; flex: 0 0 1.7rem;
+  min-height: 1.7rem; display: grid; place-items: center; font-size: .9rem }
+.walk-stop-button small { display: block; white-space: pre-wrap; color: var(--muted) }
+.walk-weather-list li { margin: 4px 0 }

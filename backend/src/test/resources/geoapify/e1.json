@@ -1,0 +1,316 @@
+{
+  "first": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            28.9748422,
+            41.0054052
+          ]
+        },
+        "properties": {
+          "name": "Örme Dikilitaş",
+          "lon": 28.9748422,
+          "lat": 41.0054052,
+          "categories": [
+            "man_made",
+            "tourism",
+            "tourism.sights",
+            "tourism.sights.memorial",
+            "tourism.sights.memorial.monument"
+          ],
+          "place_id": "51bcc227428ff93c405926751b1eb1804440f00102f901c2d9ce4200000000920310c396726d652044696b696c697461c59f"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            28.9768534,
+            41.0053843
+          ]
+        },
+        "properties": {
+          "name": "Sultanahmet Camii",
+          "lon": 28.9768534,
+          "lat": 41.0053843,
+          "categories": [
+            "building",
+            "building.historic",
+            "building.place_of_worship",
+            "building.tourism",
+            "religion",
+            "religion.place_of_worship",
+            "religion.place_of_worship.islam",
+            "tourism",
+            "tourism.attraction",
+            "tourism.sights",
+            "tourism.sights.place_of_worship",
+            "tourism.sights.place_of_worship.mosque"
+          ],
+          "opening_hours": "Mo-Su 08:30-12:15, 14:00-16:45, 17:45-18:30",
+          "place_id": "51e748f30f13fa3c4059a20cc96eb0804440f00101f901928113010000000092031153756c74616e61686d65742043616d6969"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            28.9766755,
+            41.0071162
+          ]
+        },
+        "properties": {
+          "name": "Alman Çeşmesi",
+          "lon": 28.9766755,
+          "lat": 41.0071162,
+          "categories": [
+            "building",
+            "building.historic",
+            "building.tourism",
+            "man_made",
+            "tourism",
+            "tourism.attraction",
+            "tourism.attraction.fountain",
+            "tourism.sights",
+            "wheelchair",
+            "wheelchair.yes"
+          ],
+          "place_id": "51802aec6707fa3c4059995a6f2fe9804440f00102f901428d8c060000000092030f416c6d616e20c38765c59f6d657369"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            28.9776419,
+            41.0088629
+          ]
+        },
+        "properties": {
+          "name": "Yerebatan Sarnıcı",
+          "lon": 28.9776419,
+          "lat": 41.0088629,
+          "categories": [
+            "tourism",
+            "tourism.sights"
+          ],
+          "place_id": "513faf4cbd46fa3c4059404bfa6a22814440f00102f9011784a0460000000092031359657265626174616e205361726ec4b163c4b1"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            28.9800112,
+            41.0085046
+          ]
+        },
+        "properties": {
+          "name": "Ayasofya",
+          "lon": 28.9800112,
+          "lat": 41.0085046,
+          "categories": [
+            "building",
+            "building.historic",
+            "building.place_of_worship",
+            "building.tourism",
+            "heritage",
+            "heritage.unesco",
+            "religion",
+            "religion.place_of_worship",
+            "religion.place_of_worship.islam",
+            "tourism",
+            "tourism.attraction",
+            "tourism.sights",
+            "tourism.sights.place_of_worship",
+            "tourism.sights.place_of_worship.church",
+            "wheelchair",
+            "wheelchair.yes"
+          ],
+          "opening_hours": "Mo-Su 09:00-19:30",
+          "place_id": "512c02d302e2fa3c40591ce756ad16814440f00102f901c35f8c0600000000920308417961736f667961"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            28.9809017,
+            41.0130256
+          ]
+        },
+        "properties": {
+          "name": "Gülhane Parkı",
+          "lon": 28.9809017,
+          "lat": 41.0130256,
+          "categories": [],
+          "place_id": "5104e409601cfb3c4059c4d9a7d2aa814440f00102f901dabf85010000000092030f47c3bc6c68616e65205061726bc4b1"
+        }
+      }
+    ]
+  },
+  "second": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            28.9800112,
+            41.0085046
+          ]
+        },
+        "properties": {
+          "name": "Ayasofya",
+          "lon": 28.9800112,
+          "lat": 41.0085046,
+          "categories": [
+            "building",
+            "building.historic",
+            "building.place_of_worship",
+            "building.tourism",
+            "heritage",
+            "heritage.unesco",
+            "religion",
+            "religion.place_of_worship",
+            "religion.place_of_worship.islam",
+            "tourism",
+            "tourism.attraction",
+            "tourism.sights",
+            "tourism.sights.place_of_worship",
+            "tourism.sights.place_of_worship.church",
+            "wheelchair",
+            "wheelchair.yes"
+          ],
+          "opening_hours": "Mo-Su 09:00-19:30",
+          "place_id": "512c02d302e2fa3c40591ce756ad16814440f00102f901c35f8c0600000000920308417961736f667961"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            28.9814638,
+            41.0086132
+          ]
+        },
+        "properties": {
+          "name": "Bâb-ı Hümâyûn",
+          "lon": 28.9814638,
+          "lat": 41.0086132,
+          "categories": [
+            "building",
+            "building.historic",
+            "tourism",
+            "tourism.sights",
+            "tourism.sights.city_gate"
+          ],
+          "place_id": "5103f1eb3541fb3c405980a0573c1a814440f00102f9013d43fd130000000092031242c3a2622dc4b12048c3bc6dc3a279c3bb6e"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            28.9809017,
+            41.0130256
+          ]
+        },
+        "properties": {
+          "name": "Gülhane Parkı",
+          "lon": 28.9809017,
+          "lat": 41.0130256,
+          "categories": [
+            "leisure",
+            "leisure.park"
+          ],
+          "place_id": "5104e409601cfb3c4059c4d9a7d2aa814440f00102f901dabf85010000000092030f47c3bc6c68616e65205061726bc4b1"
+        }
+      },
+      {
+        "properties": {
+          "name": "Без ID"
+        }
+      },
+      {
+        "properties": {
+          "place_id": "missing-name"
+        }
+      },
+      {
+        "properties": {
+          "place_id": "missing-coordinates",
+          "name": "Без координат"
+        }
+      }
+    ]
+  },
+  "unavailableId": "51802aec6707fa3c4059995a6f2fe9804440f00102f901428d8c060000000092030f416c6d616e20c38765c59f6d657369",
+  "details": {
+    "5103f1eb3541fb3c405980a0573c1a814440f00102f9013d43fd130000000092031242c3a2622dc4b12048c3bc6dc3a279c3bb6e": {
+      "features": [
+        {
+          "properties": {
+            "place_id": "wrong",
+            "opening_hours": "24/7"
+          }
+        },
+        {
+          "properties": {
+            "place_id": "5103f1eb3541fb3c405980a0573c1a814440f00102f9013d43fd130000000092031242c3a2622dc4b12048c3bc6dc3a279c3bb6e",
+            "datasource": {
+              "raw": {
+                "opening_hours": "Tu 10:00-11:00"
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "incomplete": {
+    "features": [
+      {
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            30.7,
+            36.9
+          ]
+        },
+        "properties": {
+          "place_id": "secondary",
+          "name": "Вторая точка",
+          "categories": {},
+          "opening_hours": 23
+        }
+      },
+      {
+        "properties": {
+          "place_id": "a",
+          "name": " "
+        }
+      },
+      {
+        "properties": {
+          "place_id": "b",
+          "name": "Неверная точка",
+          "lon": 999,
+          "lat": 99
+        }
+      }
+    ]
+  }
+}

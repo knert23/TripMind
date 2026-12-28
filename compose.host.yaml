@@ -1,0 +1,4 @@
+services:
+  db-dev:
+    ports:
+      - "127.0.0.1:${TRIPMIND_DEV_DB_PORT:-5432}:5432"

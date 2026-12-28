@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 620 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title>Паром в Босфоре на фоне стамбульских крыш</title>
+<defs>
+  <g id="bird" stroke="#173c48" stroke-width="2.8">
+    <path d="M0 2Q9 1 14 9Q17 0 29 0"/>
+  </g>
+  <g id="tree">
+    <path d="M0 0Q-10-3-3-35Q0-57 4-31Q11-3 0 0" fill="#177c78"/>
+    <path d="M0 6V-23L2-8L4-16" stroke="#193e48" stroke-width="1.8"/>
+  </g>
+  <g id="house">
+    <path d="M0 0V-28H28V0" fill="#fff0d8" stroke="#224a50" stroke-width="1.5"/>
+    <path d="M-3-28L5-37H21L31-28Z" fill="#f27f4e" stroke="#224a50" stroke-width="1.5"/>
+    <path d="M5-21h19M5-10h19" stroke="#295464" stroke-width="6" stroke-linecap="butt" stroke-dasharray="3 4"/>
+    <path d="M19-27h8v26h-8z" fill="#143746" opacity=".13"/>
+  </g>
+  <g id="block">
+    <use xlink:href="#house" transform="translate(0 0) scale(.7 .88)"/>
+    <use xlink:href="#house" transform="translate(20 0) scale(.85 1.18)"/>
+    <use xlink:href="#house" transform="translate(44 0) scale(.95 .77)"/>
+    <use xlink:href="#house" transform="translate(71 0) scale(.6 1.05)"/>
+  </g>
+  <g id="tower" stroke="#214452" stroke-width="1.6">
+    <path d="M-6 0L-4-123H4L6 0" fill="#ffefcd"/>
+    <path d="M0-120L4-118L5 0H0Z" fill="#73b9b5" stroke="none"/>
+    <path d="M-4-125L0-159L4-125Z" fill="#227f81"/>
+    <path d="M0-159V-165M-4-119H4M-5-83H5M-5-104H5"/>
+    <path d="M-7-113H7L4-107H-4ZM-7-93H7L4-87H-4ZM-8-73H8L4-66H-4Z" fill="#fff5de"/>
+  </g>
+  <g id="cupola" stroke="#173d4a" stroke-width="1.8">
+    <path d="M-24 0V-13H24V0" fill="#ffedcd"/>
+    <path d="M-25-13Q-23-31 0-34Q23-31 25-13Z" fill="#42a9a0"/>
+    <path d="M0-34Q14-32 13-14H25Q22-31 0-34" fill="#11676e" stroke="none"/>
+    <path d="M0-42V-34M-18-14Q-17-26-7-30" />
+    <path d="M-18-5H19" stroke-width="7" stroke-linecap="butt" stroke-dasharray="3 5"/>
+  </g>
+  <g id="windows" stroke="#183c49" stroke-width="7" stroke-linecap="butt" stroke-dasharray="5 5">
+    <path d="M0 0H72"/>
+  </g>
+</defs>
+<!-- Дальний берег и светлые облака -->
+<circle cx="337" cy="133" r="87" fill="#ff995c"/>
+<path d="M108 128H258M154 118H284M97 136H126M357 96H512M447 86H536M460 103H482" stroke="#ffe2c4" stroke-width="4"/>
+<path d="M54 229L76 223L89 224L96 212L118 214L133 205L144 205L147 198L155 199L173 182L195 195L226 184L260 192L280 185L301 188L329 172L364 193L408 160L427 158L455 177L478 178L483 182L496 175L509 188L528 190L543 207L557 205L570 224L600 233Z" fill="#c8e6e1"/>
+<path d="M60 231Q132 200 178 211T295 205Q345 182 421 193T570 233Z" fill="#88c8c4"/>
+<use xlink:href="#bird" transform="translate(216 61) rotate(9) scale(.8)"/>
+<use xlink:href="#bird" transform="translate(254 88) rotate(-16) scale(.59)"/>
+<use xlink:href="#bird" transform="translate(509 130) rotate(6) scale(.71)"/>
+<use xlink:href="#bird" transform="translate(532 115) rotate(-15) scale(.5)"/>
+<!-- Галатская башня -->
+<g transform="translate(150 211)" stroke="#224450" stroke-width="1.9">
+  <path d="M-17 0L-14-57H14L17 0" fill="#f4d3a0"/>
+  <path d="M4-57H14L17 0H4" fill="#d59b6b" stroke="none"/>
+  <path d="M-19-59H19L14-51H-14Z" fill="#fff5de"/>
+  <path d="M-16-59V-75H16V-59Z" fill="#ffe0b4"/>
+  <path d="M-19-74L0-111L19-74Z" fill="#197f82"/>
+  <path d="M0-117V-111M-20-74H20M-21-59H21M-14-45H14"/>
+  <path d="M-12-66H14" stroke-width="8" stroke-linecap="butt" stroke-dasharray="3 3"/>
+  <path d="M-10-35H13M-10-20H13" stroke-width="6" stroke-linecap="butt" stroke-dasharray="3 6"/>
+  <path d="M-9-78L-1-101" stroke="#c2e2d3"/>
+</g>
+<use xlink:href="#tree" transform="translate(122 226) scale(.8)"/>
+<use xlink:href="#tree" transform="translate(180 214) scale(.88)"/>
+<use xlink:href="#block" transform="translate(76 237) scale(.78 .73)"/>
+<use xlink:href="#block" transform="translate(143 235) scale(.83 .96)"/>
+<use xlink:href="#block" transform="translate(211 231) scale(.81 .65)"/>
+<use xlink:href="#tree" transform="translate(276 241) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(289 241) scale(1.5)"/>
+<!-- Каскад куполов -->
+<use xlink:href="#tower" transform="translate(320 223) scale(.9 .93)"/>
+<use xlink:href="#tower" transform="translate(362 215)"/>
+<use xlink:href="#tower" transform="translate(440 215) scale(1 1.16)"/>
+<use xlink:href="#tower" transform="translate(482 223) scale(.87 .85)"/>
+<g stroke="#173d4a" stroke-width="2">
+  <path d="M328 222V185H347V158H365V134H426V158H445V185H464V222" fill="#ffefd1"/>
+  <path d="M395 134H426V158H445V185H464V222H395" fill="#f0d4ac" stroke="none"/>
+  <use xlink:href="#cupola" transform="translate(395 157) scale(1.55 1.78)"/>
+  <use xlink:href="#cupola" transform="translate(356 186) scale(1.18 .93)"/>
+  <use xlink:href="#cupola" transform="translate(435 186) scale(1.18 .93)"/>
+  <use xlink:href="#cupola" transform="translate(395 195) scale(1.53 1.16)"/>
+  <path d="M316 222V199H474V222" fill="#ffefd1"/>
+  <use xlink:href="#cupola" transform="translate(325 204) scale(.7 .67)"/>
+  <use xlink:href="#cupola" transform="translate(356 204) scale(.7 .67)"/>
+  <use xlink:href="#cupola" transform="translate(435 204) scale(.7 .67)"/>
+  <use xlink:href="#cupola" transform="translate(465 204) scale(.7 .67)"/>
+  <path d="M315 221H477M321 210H471" stroke-width="5" stroke-linecap="butt" stroke-dasharray="3 6"/>
+</g>
+<path d="M245 237Q260 215 296 219Q307 207 318 220Q328 207 340 219Q360 206 381 213Q399 199 423 215Q440 198 468 208Q480 195 502 215Q533 206 543 235Z" fill="#277b74"/>
+<use xlink:href="#tree" transform="translate(316 232) scale(1.12)"/>
+<use xlink:href="#tree" transform="translate(468 227) scale(1.44)"/>
+<use xlink:href="#tree" transform="translate(497 225) scale(1.16)"/>
+<use xlink:href="#tree" transform="translate(510 228) scale(.9)"/>
+<use xlink:href="#block" transform="translate(360 237) scale(.8 .63)"/>
+<use xlink:href="#block" transform="translate(432 237) scale(.83 .62)"/>
+<use xlink:href="#block" transform="translate(504 237) scale(.77 .5)"/>
+<path d="M81 237H574" stroke="#173c48" stroke-width="4"/>
+<path d="M44 240H603L549 245L584 249L460 252L506 260L369 265L407 273L192 276L236 268L97 263L139 258L26 252L112 247Z" fill="#90d9d4"/>
+<path d="M340 244H408M42 242H149M437 244H501M525 251H607M392 256H472M118 265H175M75 266H103M333 271H439M268 282H378M184 286H241M456 267H483M17 251H64M76 256H108" stroke="#217f82" stroke-width="3"/>
+<path d="M343 250H387M480 249H525M293 263H378M82 247H129M254 271H323" stroke="white" stroke-width="3"/>
+<!-- Паром -->
+<g stroke="#163f50" stroke-width="2.4">
+  <path d="M219 212L217 183H238L240 212Z" fill="#ffae4f"/>
+  <path d="M218 189H238" stroke-width="6"/>
+  <path d="M182 216V175M173 191H191M265 216V171M253 188H280M265 175L299 220M182 183L156 223"/>
+  <path d="M266 172L288 177L266 182Z" fill="#f6603f" stroke="#f6603f"/>
+  <path d="M166 222V205H277V222Z" fill="#fffaf0"/>
+  <path d="M160 205H283M168 213H209M248 213H275" stroke-width="3"/>
+  <path d="M139 244V222H302V244Z" fill="#fffbf0"/>
+  <path d="M130 221H309" stroke-width="4"/>
+  <use xlink:href="#windows" transform="translate(146 231)"/>
+  <use xlink:href="#windows" transform="translate(226 231)"/>
+  <path d="M118 242L217 244L329 237L315 258H141Z" fill="#143b4a"/>
+  <path d="M130 246L214 249L320 243" stroke="#fff5d8"/>
+  <path d="M151 258H304" stroke="#ff8149" stroke-width="4"/>
+  <circle cx="227" cy="221" r="7" fill="white" stroke="#ec684b" stroke-width="4"/>
+</g>
+<path d="M101 257H134M144 263H254M284 261H341M187 272H217" stroke="#fcffff" stroke-width="3"/>
+</svg>

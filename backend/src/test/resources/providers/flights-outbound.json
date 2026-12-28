@@ -1,0 +1,70 @@
+{
+  "search_parameters": {
+    "currency": "USD",
+    "outbound_date": "2027-06-10",
+    "return_date": "2027-06-17"
+  },
+  "best_flights": [
+    {
+      "departure_token": "fixture-departure-pc387",
+      "price": 771,
+      "flights": [
+        {
+          "flight_number": "PC 387",
+          "airline": "Fixture Air",
+          "departure_airport": {
+            "id": "VKO",
+            "date": "2027-06-10",
+            "time": "04:00"
+          },
+          "arrival_airport": {
+            "id": "SAW",
+            "date": "2027-06-10",
+            "time": "08:10"
+          }
+        }
+      ]
+    },
+    {
+      "departure_token": "fixture-departure-xx399",
+      "price": 820,
+      "flights": [
+        {
+          "flight_number": "XX 399",
+          "airline": "Fixture Air",
+          "departure_airport": {
+            "id": "SVO",
+            "date": "2027-06-10",
+            "time": "10:00"
+          },
+          "arrival_airport": {
+            "id": "IST",
+            "date": "2027-06-10",
+            "time": "14:15"
+          }
+        }
+      ]
+    }
+  ],
+  "other_flights": [
+    {
+      "price": 699,
+      "flights": [
+        {
+          "flight_number": "PC 387",
+          "airline": "Fixture Air",
+          "departure_airport": {
+            "id": "VKO",
+            "date": "2027-06-10",
+            "time": "04:00"
+          },
+          "arrival_airport": {
+            "id": "SAW",
+            "date": "2027-06-10",
+            "time": "08:10"
+          }
+        }
+      ]
+    }
+  ]
+}

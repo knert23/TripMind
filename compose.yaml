@@ -1,0 +1,78 @@
+name: tripmind-local
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db-dev:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${TRIPMIND_APP_PORT:-8080}:8080"
+    env_file:
+      - path: .env.local
+        required: false
+    environment:
+      SPRING_PROFILES_ACTIVE: dev
+      SERVER_ADDRESS: 0.0.0.0
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db-dev:5432/tripmind_dev
+      TRIPMIND_DEV_DB_PASSWORD: ${TRIPMIND_DEV_DB_PASSWORD:-}
+      TRIPMIND_PROVIDERS_MODE: ${TRIPMIND_PROVIDERS_MODE:-fixture}
+      TRIPMIND_SEARCHAPI_MAX_PROCESS_ATTEMPTS: "${TRIPMIND_SEARCHAPI_MAX_PROCESS_ATTEMPTS:-30}"
+      TRIPMIND_PROVIDERS_MAX_RETRIES: "0"
+      TRIPMIND_PROVIDERS_SEARCHAPI_CONNECT_TIMEOUT_MS: "5000"
+      TRIPMIND_PROVIDERS_SEARCHAPI_READ_TIMEOUT_MS: "12000"
+      TRIPMIND_PROVIDERS_SEARCHAPI_TRAVEL_TIMEOUT_MS: "60000"
+      TRIPMIND_PROVIDERS_SEARCH_TIMEOUT_MS: "250000"
+      TRIPMIND_ITINERARY_MODE: live
+      TRIPMIND_ITINERARY_WEATHER: "true"
+      TRIPMIND_AGENT_MODE: gigachat
+      TRIPMIND_AGENT_DIALOGUE: "true"
+      TRIPMIND_DYNAMIC_PLACES: "${TRIPMIND_DYNAMIC_PLACES:-false}"
+      TRIPMIND_DYNAMIC_PLACES_PATIENT: "true"
+      TRIPMIND_DOCKER_LIVE: "true"
+      TRIPMIND_PROVIDER_ATTEMPTS: "${TRIPMIND_PROVIDER_ATTEMPTS:-true}"
+    healthcheck:
+      test:
+        - CMD
+        - bash
+        - -ec
+        - |
+          exec 3<>/dev/tcp/127.0.0.1/8080
+          printf 'GET / HTTP/1.0\r\n\r\n' >&3
+          grep -q '^HTTP/.* 200 ' <&3
+      interval: 10s
+      timeout: 5s
+      retries: 12
+  db-dev:
+    restart: unless-stopped
+    image: postgres:18.3
+    environment:
+      POSTGRES_DB: tripmind_dev
+      POSTGRES_USER: tripmind_dev
+      POSTGRES_PASSWORD: ${TRIPMIND_DEV_DB_PASSWORD:-}
+    volumes:
+      # Начиная с PostgreSQL 18, образ хранит PGDATA в подкаталоге этого пути.
+      - tripmind-dev-data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "tripmind_dev", "-d", "tripmind_dev"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+  db-test:
+    profiles: [test]
+    image: postgres:18.3
+    environment:
+      POSTGRES_DB: tripmind_test
+      POSTGRES_USER: tripmind_test
+      POSTGRES_PASSWORD: ${TRIPMIND_TEST_DB_PASSWORD:-}
+    ports:
+      - "127.0.0.1:${TRIPMIND_TEST_DB_PORT:-5433}:5432"
+    tmpfs:
+      - /var/lib/postgresql
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "tripmind_test", "-d", "tripmind_test"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+volumes:
+  tripmind-dev-data:

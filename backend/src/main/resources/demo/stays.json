@@ -1,0 +1,17 @@
+{
+  "economy": {
+    "name": "Seyithan Palace Hotel",
+    "rating": 3.6,
+    "total_price": { "extracted_price": 179 }
+  },
+  "daytime": {
+    "name": "ibis Istanbul Esenyurt",
+    "rating": 4.2,
+    "total_price": { "extracted_price": 281 }
+  },
+  "apartment": {
+    "title": "Istanbul Center",
+    "rating": 4.63,
+    "price": { "extracted_total_with_taxes": 363.90 }
+  }
+}

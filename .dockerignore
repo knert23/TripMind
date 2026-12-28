@@ -1,0 +1,13 @@
+**
+!Dockerfile
+!frontend/package.json
+!frontend/pnpm-lock.yaml
+!frontend/index.html
+!frontend/tsconfig.json
+!frontend/vite.config.ts
+!frontend/src/**
+!frontend/prototype/assets/**
+!backend/pom.xml
+!backend/src/main/**
+!backend/src/spa/**
+!scripts/certs/russian-trusted-root.crt

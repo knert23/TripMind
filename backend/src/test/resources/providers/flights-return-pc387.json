@@ -1,0 +1,68 @@
+{
+  "search_parameters": {
+    "currency": "USD",
+    "outbound_date": "2027-06-10",
+    "return_date": "2027-06-17"
+  },
+  "best_flights": [
+    {
+      "price": 771,
+      "flights": [
+        {
+          "flight_number": "PC 386",
+          "airline": "Fixture Air",
+          "departure_airport": {
+            "id": "SAW",
+            "date": "2027-06-17",
+            "time": "22:40"
+          },
+          "arrival_airport": {
+            "id": "VKO",
+            "date": "2027-06-18",
+            "time": "02:55"
+          }
+        }
+      ]
+    },
+    {
+      "price": 807,
+      "flights": [
+        {
+          "flight_number": "PC 388",
+          "airline": "Fixture Air",
+          "departure_airport": {
+            "id": "SAW",
+            "date": "2027-06-17",
+            "time": "09:45"
+          },
+          "arrival_airport": {
+            "id": "VKO",
+            "date": "2027-06-17",
+            "time": "14:00"
+          }
+        }
+      ]
+    }
+  ],
+  "other_flights": [
+    {
+      "price": 700,
+      "flights": [
+        {
+          "flight_number": "PC 390",
+          "airline": "Fixture Air",
+          "departure_airport": {
+            "id": "SAW",
+            "date": "2027-06-18",
+            "time": "17:45"
+          },
+          "arrival_airport": {
+            "id": "VKO",
+            "date": "2027-06-18",
+            "time": "22:00"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+.search-confirmation { margin-top: 10px }
+.search-confirmation button:disabled,
+.search-clarification button:disabled { opacity: .55; cursor: not-allowed }
+.search-error { color: #851e2c; margin-top: 8px }
+.result-state { margin: 0 0 14px; font-weight: 650 }
+.result-previous { display: inline-block; margin-bottom: 9px }
+.result-warnings {
+  padding: 12px 12px 12px 32px; margin: 0 0 16px;
+  background: #fdf2df; color: #56340d; border-radius: 10px;
+}
+.result-empty { margin-top: 12px }
+.result-breakdown { display: grid; gap: 4px; margin: 4px 0 0; font-size: 14px; color: var(--muted) }
+.result-breakdown div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 6px }
+.result-breakdown dd { margin: 0; font-weight: 600; color: var(--ink); text-align: right }
+.result-local-note { font-size: 13px }
+.result-leg { margin-top: 6px }
+.result-leg ul { list-style: none; margin: 0; padding: 0 }
+.result-segment { margin: 5px 0 8px }
+.result-next-day { color: #814419; font-weight: 600 }
+.search-clarification { margin-top: 20px }
+.search-clarification label { display: grid; gap: 7px; font-weight: 600 }
+.search-clarification textarea {
+  resize: vertical; min-height: 64px; min-width: 0; max-width: 100%; width: 100%;
+  font: inherit; font-weight: 400; color: inherit;
+  border: 1px solid #a3b7b9; border-radius: 10px; padding: 8px 11px;
+}
+.search-clarification form button { margin-top: 8px }
+.search-clarification__reply { margin-top: 12px; border-radius: 10px; background: var(--soft); padding: 10px 12px }
+
+.bookmark-toolbar { display: flex; flex-wrap: wrap; gap: 9px 16px; align-items: center; margin-bottom: 11px }
+.bookmark-actions { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px; margin-top: auto }
+.bookmark-actions button:disabled { opacity: .72; cursor: not-allowed }
+.bookmark-actions button[aria-pressed="true"] { opacity: 1; background: var(--soft) }
+.option-card.bookmark-selected { border: 2px solid var(--teal); background: #f5fbfa }
+.bookmark-fallback { margin-top: 14px }
+
+.result-checked { color: var(--muted); font-size: 14px; margin: 0 0 12px }
+.result-refresh { margin: 0 0 14px }
+.result-segment + .result-segment { border-top: 1px solid var(--line); padding-top: 6px }
+.search-condition-cities button { margin: 5px 6px 0 0 }
+.profile-price-refresh { margin-top: 10px }
+
+.search-dialogue { list-style: none; padding: 0; margin: 10px 0 16px; display: grid; gap: 8px }
+.search-dialogue li { max-width: min(100%, 44rem); padding: 9px 12px; border-radius: 10px; overflow-wrap: anywhere }
+.search-dialogue li > div { color: var(--muted); font-size: 13px }
+.search-dialogue li p { white-space: pre-wrap }
+.search-dialogue__user { background: #edf5f4; justify-self: end }
+.search-dialogue__assistant { background: #f3f5f6; justify-self: start }
+.chat-selection { margin-top: 7px; color: var(--teal) }
+.chat-history-error, .manual-dialogue, .previous-search { margin: 10px 0 14px }
+.option-card.chat-option-selected { outline: 2px solid #29877b; outline-offset: -2px }
+.manual-dialogue fieldset {
+  border: 1px solid var(--line); border-radius: 10px; margin-inline: 0;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; min-width: 0;
+}
+.manual-dialogue form :is(input, select) {
+  font: inherit; color: inherit; border: 1px solid #a3b7b9; border-radius: 10px;
+  padding: 6px 8px; width: 100%; min-width: 0; min-height: 42px; background: white;
+}
+.manual-dialogue [role="alert"] { grid-column: 1 / -1 }
+.previous-search h2 { margin-bottom: 8px }
+.previous-search > p { margin-bottom: 9px }
+@media (max-width: 560px) {
+  .manual-dialogue fieldset { grid-template-columns: minmax(0, 1fr) }
+}
+
+/* Every comparison card shares intrinsic tracks with its neighbours. Each track grows
+   to fit the longest item in that row, including wrapped titles and optional provider data.
+   Single-column and older browsers keep the ordinary vertical card flow. */
+.result-option { min-width: 0 }
+.result-option.bookmark-selected {
+  border-width: 1px;
+  box-shadow: inset 0 0 0 1px var(--teal), 0 4px 18px #16334008;
+}
+.result-actions {
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; align-items: stretch;
+}
+.result-option .result-actions .button {
+  width: 100%; min-width: 0; margin: 0; align-self: stretch;
+  white-space: normal; overflow-wrap: anywhere;
+}
+.result-option .result-actions:empty { display: none }
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 656px) {
+    .result-cards { row-gap: 0 }
+    .result-cards > .result-option {
+      display: grid; grid-template-columns: minmax(0, 1fr);
+      grid-row: span 15; grid-template-rows: subgrid; row-gap: 0;
+      margin-bottom: 18px;
+    }
+    .result-option > .result-rank-badge { grid-row: 1 }
+    .result-option > h2 { grid-row: 2 }
+    .result-option > .option-price { grid-row: 3 }
+    .result-option > .result-breakdown {
+      grid-row: 4 / span 2; grid-template-rows: subgrid; row-gap: 0;
+    }
+    .result-option .result-breakdown > div + div { margin-top: 4px }
+    .result-option > .option-detail {
+      grid-row: 6 / span 7; grid-template-rows: subgrid; row-gap: 0;
+    }
+    .result-option .result-flights {
+      display: grid; grid-template-columns: minmax(0, 1fr);
+      grid-row: 1 / span 3; grid-template-rows: subgrid; row-gap: 0;
+    }
+    .result-option .result-stay { grid-row: 4; margin-top: 8px }
+    .result-option .result-sources { grid-row: 5; margin-top: 8px }
+    .result-option .result-reason { grid-row: 6; margin-top: 8px }
+    .result-option .option-detail > .result-checked { grid-row: 7; margin: 8px 0 0 }
+    .result-option > .result-actions {
+      display: grid; grid-row: 13 / span 3; grid-template-rows: subgrid;
+      row-gap: 0; margin: 0;
+    }
+    .result-option .result-walk-action { grid-row: 1 }
+    .result-option .result-save-action, .result-option .result-saved-label { grid-row: 2 }
+    .result-option .result-choose-action { grid-row: 3 }
+    .result-option .result-actions :is(.result-save-action, .result-choose-action) { margin-top: 8px }
+    /* Keep row tracks in historical cards without actions, without adding visible placeholders. */
+    .result-option > .result-actions:empty { display: grid }
+  }
+}
+
+/* Comparison hierarchy: teal for confirmed values, soft sections for information,
+   neutral metadata. No colour alone encodes a rank or a missing price. */
+.result-option > h2 {
+  font-size: clamp(18px, 1.7vw, 21px); line-height: 1.2;
+}
+.result-option > .option-price {
+  color: var(--dark); font-weight: 750; font-size: clamp(27px, 2.7vw, 34px);
+  line-height: 1.18; letter-spacing: -.04em; font-variant-numeric: tabular-nums;
+}
+.result-option > .result-price-unconfirmed { color: var(--muted); font-size: 23px; letter-spacing: -.02em }
+.result-rank-badge {
+  display: inline-block; justify-self: start; align-self: flex-start;
+  max-width: 100%; border: 1px solid #d5e3e1; border-radius: 999px;
+  padding: 3px 10px; margin-bottom: 10px; color: var(--dark);
+  font-size: 12px; font-weight: 650; background: #f1f6f5;
+}
+.result-rank-cheapest { background: #dff3ec; border-color: #9acabe; color: var(--dark) }
+.result-option .result-breakdown { font-size: 13px; margin-top: 9px; line-height: 1.4 }
+.result-option .result-breakdown dd { font-variant-numeric: tabular-nums }
+.result-option > .option-detail { margin-top: 14px; padding-top: 12px; font-size: 14px }
+.result-flights {
+  min-width: 0; padding: 11px 12px; border-radius: 12px;
+  background: #f0f7f5; border: 1px solid #dfebe8;
+}
+.result-local-note { color: var(--muted); font-size: 12px; line-height: 1.4 }
+.result-leg { border-top: 1px solid #d5e4df; padding-top: 8px; margin-top: 10px }
+.result-leg-label, .result-stay-kind {
+  color: var(--dark); font-size: 12px; line-height: 1.35; font-weight: 750;
+  text-transform: uppercase; letter-spacing: .045em;
+}
+.result-segment { margin: 5px 0 3px }
+.result-segment-route { font-size: 14px; margin: 0 0 3px }
+.result-segment-time { font-size: 13px; line-height: 1.45 }
+.result-segment-time .result-clock { font-size: 15px; color: var(--ink); font-variant-numeric: tabular-nums }
+.result-next-day { font-size: 12px; margin-top: 3px }
+.result-stay {
+  min-width: 0; border-radius: 12px; border: 1px solid #e0e8e8; padding: 11px 12px;
+  background: #f8faf9;
+}
+.result-stay-name { font-size: 15px; line-height: 1.35; margin-top: 5px }
+.result-stay-dates { font-size: 13px; margin-top: 5px }
+.result-rating {
+  display: inline-block; max-width: 100%; margin-top: 8px; padding: 2px 8px;
+  color: var(--dark); background: #e4efec; border-radius: 999px; font-size: 12px; font-weight: 650;
+}
+.result-rating-unavailable { margin-top: 6px; font-size: 12px }
+.result-sources, .result-reason, .result-option .option-detail > .result-checked { font-size: 12px; line-height: 1.45 }
+.result-reason { color: var(--ink); border-left: 2px solid #bedbd3; padding-left: 7px }

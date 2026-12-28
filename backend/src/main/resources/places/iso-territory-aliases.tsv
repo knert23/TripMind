@@ -1,0 +1,530 @@
+# CLDR 48.0.0; ISO-3166 only; code,locale,CLDR key,name
+AD	ru	AD	Андорра
+AE	ru	AE	ОАЭ
+AF	ru	AF	Афганистан
+AG	ru	AG	Антигуа и Барбуда
+AI	ru	AI	Ангилья
+AL	ru	AL	Албания
+AM	ru	AM	Армения
+AO	ru	AO	Ангола
+AQ	ru	AQ	Антарктида
+AR	ru	AR	Аргентина
+AS	ru	AS	Американское Самоа
+AT	ru	AT	Австрия
+AU	ru	AU	Австралия
+AW	ru	AW	Аруба
+AX	ru	AX	Аландские о-ва
+AZ	ru	AZ	Азербайджан
+BA	ru	BA	Босния и Герцеговина
+BB	ru	BB	Барбадос
+BD	ru	BD	Бангладеш
+BE	ru	BE	Бельгия
+BF	ru	BF	Буркина-Фасо
+BG	ru	BG	Болгария
+BH	ru	BH	Бахрейн
+BI	ru	BI	Бурунди
+BJ	ru	BJ	Бенин
+BL	ru	BL	Сен-Бартелеми
+BM	ru	BM	Бермудские о-ва
+BN	ru	BN	Бруней
+BO	ru	BO	Боливия
+BQ	ru	BQ	Бонэйр, Синт-Эстатиус и Саба
+BR	ru	BR	Бразилия
+BS	ru	BS	Багамы
+BT	ru	BT	Бутан
+BV	ru	BV	о-в Буве
+BW	ru	BW	Ботсвана
+BY	ru	BY	Беларусь
+BZ	ru	BZ	Белиз
+CA	ru	CA	Канада
+CC	ru	CC	Кокосовые о-ва
+CD	ru	CD	Конго - Киншаса
+CD	ru	CD-alt-variant	Конго (ДРК)
+CF	ru	CF	Центрально-Африканская Республика
+CG	ru	CG	Конго - Браззавиль
+CG	ru	CG-alt-variant	Республика Конго
+CH	ru	CH	Швейцария
+CI	ru	CI	Кот-д’Ивуар
+CK	ru	CK	о-ва Кука
+CL	ru	CL	Чили
+CM	ru	CM	Камерун
+CN	ru	CN	Китай
+CO	ru	CO	Колумбия
+CR	ru	CR	Коста-Рика
+CU	ru	CU	Куба
+CV	ru	CV	Кабо-Верде
+CW	ru	CW	Кюрасао
+CX	ru	CX	о-в Рождества
+CY	ru	CY	Кипр
+CZ	ru	CZ	Чехия
+CZ	ru	CZ-alt-variant	Чешская Республика
+DE	ru	DE	Германия
+DJ	ru	DJ	Джибути
+DK	ru	DK	Дания
+DM	ru	DM	Доминика
+DO	ru	DO	Доминиканская Республика
+DZ	ru	DZ	Алжир
+EC	ru	EC	Эквадор
+EE	ru	EE	Эстония
+EG	ru	EG	Египет
+EH	ru	EH	Западная Сахара
+ER	ru	ER	Эритрея
+ES	ru	ES	Испания
+ET	ru	ET	Эфиопия
+FI	ru	FI	Финляндия
+FJ	ru	FJ	Фиджи
+FK	ru	FK	Фолклендские о-ва
+FK	ru	FK-alt-variant	Фолклендские (Мальвинские) о-ва
+FM	ru	FM	Федеративные Штаты Микронезии
+FO	ru	FO	Фарерские о-ва
+FR	ru	FR	Франция
+GA	ru	GA	Габон
+GB	ru	GB	Великобритания
+GB	ru	GB-alt-short	Британия
+GD	ru	GD	Гренада
+GE	ru	GE	Грузия
+GF	ru	GF	Французская Гвиана
+GG	ru	GG	Гернси
+GH	ru	GH	Гана
+GI	ru	GI	Гибралтар
+GL	ru	GL	Гренландия
+GM	ru	GM	Гамбия
+GN	ru	GN	Гвинея
+GP	ru	GP	Гваделупа
+GQ	ru	GQ	Экваториальная Гвинея
+GR	ru	GR	Греция
+GS	ru	GS	Южная Георгия и Южные Сандвичевы о-ва
+GT	ru	GT	Гватемала
+GU	ru	GU	Гуам
+GW	ru	GW	Гвинея-Бисау
+GY	ru	GY	Гайана
+HK	ru	HK	Гонконг (САР)
+HK	ru	HK-alt-short	Гонконг
+HM	ru	HM	о-ва Херд и Макдональд
+HN	ru	HN	Гондурас
+HR	ru	HR	Хорватия
+HT	ru	HT	Гаити
+HU	ru	HU	Венгрия
+ID	ru	ID	Индонезия
+IE	ru	IE	Ирландия
+IL	ru	IL	Израиль
+IM	ru	IM	о-в Мэн
+IN	ru	IN	Индия
+IO	ru	IO	Британская территория в Индийском океане
+IQ	ru	IQ	Ирак
+IR	ru	IR	Иран
+IS	ru	IS	Исландия
+IT	ru	IT	Италия
+JE	ru	JE	Джерси
+JM	ru	JM	Ямайка
+JO	ru	JO	Иордания
+JP	ru	JP	Япония
+KE	ru	KE	Кения
+KG	ru	KG	Киргизия
+KH	ru	KH	Камбоджа
+KI	ru	KI	Кирибати
+KM	ru	KM	Коморы
+KN	ru	KN	Сент-Китс и Невис
+KP	ru	KP	КНДР
+KR	ru	KR	Республика Корея
+KW	ru	KW	Кувейт
+KY	ru	KY	о-ва Кайман
+KZ	ru	KZ	Казахстан
+LA	ru	LA	Лаос
+LB	ru	LB	Ливан
+LC	ru	LC	Сент-Люсия
+LI	ru	LI	Лихтенштейн
+LK	ru	LK	Шри-Ланка
+LR	ru	LR	Либерия
+LS	ru	LS	Лесото
+LT	ru	LT	Литва
+LU	ru	LU	Люксембург
+LV	ru	LV	Латвия
+LY	ru	LY	Ливия
+MA	ru	MA	Марокко
+MC	ru	MC	Монако
+MD	ru	MD	Молдова
+ME	ru	ME	Черногория
+MF	ru	MF	Сен-Мартен
+MG	ru	MG	Мадагаскар
+MH	ru	MH	Маршалловы о-ва
+MK	ru	MK	Северная Македония
+ML	ru	ML	Мали
+MM	ru	MM	Мьянма (Бирма)
+MN	ru	MN	Монголия
+MO	ru	MO	Макао (САР)
+MO	ru	MO-alt-short	Макао
+MP	ru	MP	Северные Марианские о-ва
+MQ	ru	MQ	Мартиника
+MR	ru	MR	Мавритания
+MS	ru	MS	Монтсеррат
+MT	ru	MT	Мальта
+MU	ru	MU	Маврикий
+MV	ru	MV	Мальдивы
+MW	ru	MW	Малави
+MX	ru	MX	Мексика
+MY	ru	MY	Малайзия
+MZ	ru	MZ	Мозамбик
+NA	ru	NA	Намибия
+NC	ru	NC	Новая Каледония
+NE	ru	NE	Нигер
+NF	ru	NF	о-в Норфолк
+NG	ru	NG	Нигерия
+NI	ru	NI	Никарагуа
+NL	ru	NL	Нидерланды
+NO	ru	NO	Норвегия
+NP	ru	NP	Непал
+NR	ru	NR	Науру
+NU	ru	NU	Ниуэ
+NZ	ru	NZ	Новая Зеландия
+NZ	ru	NZ-alt-variant	Аотеароа (Новая Зеландия)
+OM	ru	OM	Оман
+PA	ru	PA	Панама
+PE	ru	PE	Перу
+PF	ru	PF	Французская Полинезия
+PG	ru	PG	Папуа — Новая Гвинея
+PH	ru	PH	Филиппины
+PK	ru	PK	Пакистан
+PL	ru	PL	Польша
+PM	ru	PM	Сен-Пьер и Микелон
+PN	ru	PN	о-ва Питкэрн
+PR	ru	PR	Пуэрто-Рико
+PS	ru	PS	Палестинские территории
+PS	ru	PS-alt-short	Палестина
+PT	ru	PT	Португалия
+PW	ru	PW	Палау
+PY	ru	PY	Парагвай
+QA	ru	QA	Катар
+RE	ru	RE	Реюньон
+RO	ru	RO	Румыния
+RS	ru	RS	Сербия
+RU	ru	RU	Россия
+RW	ru	RW	Руанда
+SA	ru	SA	Саудовская Аравия
+SB	ru	SB	Соломоновы о-ва
+SC	ru	SC	Сейшельские о-ва
+SD	ru	SD	Судан
+SE	ru	SE	Швеция
+SG	ru	SG	Сингапур
+SH	ru	SH	о-в Св. Елены
+SI	ru	SI	Словения
+SJ	ru	SJ	Шпицберген и Ян-Майен
+SK	ru	SK	Словакия
+SL	ru	SL	Сьерра-Леоне
+SM	ru	SM	Сан-Марино
+SN	ru	SN	Сенегал
+SO	ru	SO	Сомали
+SR	ru	SR	Суринам
+SS	ru	SS	Южный Судан
+ST	ru	ST	Сан-Томе и Принсипи
+SV	ru	SV	Сальвадор
+SX	ru	SX	Синт-Мартен
+SY	ru	SY	Сирия
+SZ	ru	SZ	Эсватини
+SZ	ru	SZ-alt-variant	Свазиленд
+TC	ru	TC	Тёркс и Кайкос
+TD	ru	TD	Чад
+TF	ru	TF	Французские Южные территории
+TG	ru	TG	Того
+TH	ru	TH	Таиланд
+TJ	ru	TJ	Таджикистан
+TK	ru	TK	Токелау
+TL	ru	TL	Восточный Тимор
+TL	ru	TL-alt-variant	Тимор-Лесте
+TM	ru	TM	Туркменистан
+TN	ru	TN	Тунис
+TO	ru	TO	Тонга
+TR	ru	TR	Турция
+TT	ru	TT	Тринидад и Тобаго
+TV	ru	TV	Тувалу
+TW	ru	TW	Тайвань
+TZ	ru	TZ	Танзания
+UA	ru	UA	Украина
+UG	ru	UG	Уганда
+UM	ru	UM	Внешние малые о-ва (США)
+US	ru	US	Соединенные Штаты
+US	ru	US-alt-short	США
+UY	ru	UY	Уругвай
+UZ	ru	UZ	Узбекистан
+VA	ru	VA	Ватикан
+VC	ru	VC	Сент-Винсент и Гренадины
+VE	ru	VE	Венесуэла
+VG	ru	VG	Виргинские о-ва (Великобритания)
+VI	ru	VI	Виргинские о-ва (США)
+VN	ru	VN	Вьетнам
+VU	ru	VU	Вануату
+WF	ru	WF	Уоллис и Футуна
+WS	ru	WS	Самоа
+YE	ru	YE	Йемен
+YT	ru	YT	Майотта
+ZA	ru	ZA	Южно-Африканская Республика
+ZM	ru	ZM	Замбия
+ZW	ru	ZW	Зимбабве
+AD	en	AD	Andorra
+AE	en	AE	United Arab Emirates
+AF	en	AF	Afghanistan
+AG	en	AG	Antigua & Barbuda
+AI	en	AI	Anguilla
+AL	en	AL	Albania
+AM	en	AM	Armenia
+AO	en	AO	Angola
+AQ	en	AQ	Antarctica
+AR	en	AR	Argentina
+AS	en	AS	American Samoa
+AT	en	AT	Austria
+AU	en	AU	Australia
+AW	en	AW	Aruba
+AX	en	AX	Åland Islands
+AZ	en	AZ	Azerbaijan
+BA	en	BA	Bosnia & Herzegovina
+BA	en	BA-alt-short	Bosnia
+BB	en	BB	Barbados
+BD	en	BD	Bangladesh
+BE	en	BE	Belgium
+BF	en	BF	Burkina Faso
+BG	en	BG	Bulgaria
+BH	en	BH	Bahrain
+BI	en	BI	Burundi
+BJ	en	BJ	Benin
+BL	en	BL	St. Barthélemy
+BM	en	BM	Bermuda
+BN	en	BN	Brunei
+BO	en	BO	Bolivia
+BQ	en	BQ	Caribbean Netherlands
+BR	en	BR	Brazil
+BS	en	BS	Bahamas
+BT	en	BT	Bhutan
+BV	en	BV	Bouvet Island
+BW	en	BW	Botswana
+BY	en	BY	Belarus
+BZ	en	BZ	Belize
+CA	en	CA	Canada
+CC	en	CC	Cocos (Keeling) Islands
+CC	en	CC-alt-short	Cocos Islands
+CD	en	CD	Congo - Kinshasa
+CD	en	CD-alt-variant	Congo (DRC)
+CF	en	CF	Central African Republic
+CG	en	CG	Congo - Brazzaville
+CG	en	CG-alt-variant	Congo (Republic)
+CH	en	CH	Switzerland
+CI	en	CI	Côte d’Ivoire
+CI	en	CI-alt-variant	Ivory Coast
+CK	en	CK	Cook Islands
+CL	en	CL	Chile
+CM	en	CM	Cameroon
+CN	en	CN	China
+CO	en	CO	Colombia
+CR	en	CR	Costa Rica
+CU	en	CU	Cuba
+CV	en	CV	Cape Verde
+CV	en	CV-alt-variant	Cabo Verde
+CW	en	CW	Curaçao
+CX	en	CX	Christmas Island
+CY	en	CY	Cyprus
+CZ	en	CZ	Czechia
+CZ	en	CZ-alt-variant	Czech Republic
+DE	en	DE	Germany
+DJ	en	DJ	Djibouti
+DK	en	DK	Denmark
+DM	en	DM	Dominica
+DO	en	DO	Dominican Republic
+DZ	en	DZ	Algeria
+EC	en	EC	Ecuador
+EE	en	EE	Estonia
+EG	en	EG	Egypt
+EH	en	EH	Western Sahara
+ER	en	ER	Eritrea
+ES	en	ES	Spain
+ET	en	ET	Ethiopia
+FI	en	FI	Finland
+FJ	en	FJ	Fiji
+FK	en	FK	Falkland Islands
+FK	en	FK-alt-variant	Falkland Islands (Islas Malvinas)
+FM	en	FM	Micronesia
+FO	en	FO	Faroe Islands
+FR	en	FR	France
+GA	en	GA	Gabon
+GB	en	GB	United Kingdom
+GB	en	GB-alt-short	UK
+GD	en	GD	Grenada
+GE	en	GE	Georgia
+GF	en	GF	French Guiana
+GG	en	GG	Guernsey
+GH	en	GH	Ghana
+GI	en	GI	Gibraltar
+GL	en	GL	Greenland
+GM	en	GM	Gambia
+GN	en	GN	Guinea
+GP	en	GP	Guadeloupe
+GQ	en	GQ	Equatorial Guinea
+GR	en	GR	Greece
+GS	en	GS	South Georgia & South Sandwich Islands
+GT	en	GT	Guatemala
+GU	en	GU	Guam
+GW	en	GW	Guinea-Bissau
+GY	en	GY	Guyana
+HK	en	HK	Hong Kong SAR China
+HK	en	HK-alt-short	Hong Kong
+HM	en	HM	Heard & McDonald Islands
+HN	en	HN	Honduras
+HR	en	HR	Croatia
+HT	en	HT	Haiti
+HU	en	HU	Hungary
+ID	en	ID	Indonesia
+IE	en	IE	Ireland
+IL	en	IL	Israel
+IM	en	IM	Isle of Man
+IN	en	IN	India
+IO	en	IO	British Indian Ocean Territory
+IQ	en	IQ	Iraq
+IR	en	IR	Iran
+IS	en	IS	Iceland
+IT	en	IT	Italy
+JE	en	JE	Jersey
+JM	en	JM	Jamaica
+JO	en	JO	Jordan
+JP	en	JP	Japan
+KE	en	KE	Kenya
+KG	en	KG	Kyrgyzstan
+KH	en	KH	Cambodia
+KI	en	KI	Kiribati
+KM	en	KM	Comoros
+KN	en	KN	St. Kitts & Nevis
+KP	en	KP	North Korea
+KR	en	KR	South Korea
+KW	en	KW	Kuwait
+KY	en	KY	Cayman Islands
+KZ	en	KZ	Kazakhstan
+LA	en	LA	Laos
+LB	en	LB	Lebanon
+LC	en	LC	St. Lucia
+LI	en	LI	Liechtenstein
+LK	en	LK	Sri Lanka
+LR	en	LR	Liberia
+LS	en	LS	Lesotho
+LT	en	LT	Lithuania
+LU	en	LU	Luxembourg
+LV	en	LV	Latvia
+LY	en	LY	Libya
+MA	en	MA	Morocco
+MC	en	MC	Monaco
+MD	en	MD	Moldova
+ME	en	ME	Montenegro
+MF	en	MF	St. Martin
+MG	en	MG	Madagascar
+MH	en	MH	Marshall Islands
+MK	en	MK	North Macedonia
+ML	en	ML	Mali
+MM	en	MM	Myanmar (Burma)
+MM	en	MM-alt-short	Myanmar
+MN	en	MN	Mongolia
+MO	en	MO	Macao SAR China
+MO	en	MO-alt-short	Macao
+MP	en	MP	Northern Mariana Islands
+MQ	en	MQ	Martinique
+MR	en	MR	Mauritania
+MS	en	MS	Montserrat
+MT	en	MT	Malta
+MU	en	MU	Mauritius
+MV	en	MV	Maldives
+MW	en	MW	Malawi
+MX	en	MX	Mexico
+MY	en	MY	Malaysia
+MZ	en	MZ	Mozambique
+NA	en	NA	Namibia
+NC	en	NC	New Caledonia
+NE	en	NE	Niger
+NF	en	NF	Norfolk Island
+NG	en	NG	Nigeria
+NI	en	NI	Nicaragua
+NL	en	NL	Netherlands
+NO	en	NO	Norway
+NP	en	NP	Nepal
+NR	en	NR	Nauru
+NU	en	NU	Niue
+NZ	en	NZ	New Zealand
+NZ	en	NZ-alt-variant	Aotearoa New Zealand
+OM	en	OM	Oman
+PA	en	PA	Panama
+PE	en	PE	Peru
+PF	en	PF	French Polynesia
+PG	en	PG	Papua New Guinea
+PH	en	PH	Philippines
+PK	en	PK	Pakistan
+PL	en	PL	Poland
+PM	en	PM	St. Pierre & Miquelon
+PN	en	PN	Pitcairn Islands
+PN	en	PN-alt-short	Pitcairn
+PR	en	PR	Puerto Rico
+PS	en	PS	Palestinian Territories
+PS	en	PS-alt-short	Palestine
+PT	en	PT	Portugal
+PW	en	PW	Palau
+PY	en	PY	Paraguay
+QA	en	QA	Qatar
+RE	en	RE	Réunion
+RO	en	RO	Romania
+RS	en	RS	Serbia
+RU	en	RU	Russia
+RW	en	RW	Rwanda
+SA	en	SA	Saudi Arabia
+SB	en	SB	Solomon Islands
+SC	en	SC	Seychelles
+SD	en	SD	Sudan
+SE	en	SE	Sweden
+SG	en	SG	Singapore
+SH	en	SH	St. Helena
+SI	en	SI	Slovenia
+SJ	en	SJ	Svalbard & Jan Mayen
+SK	en	SK	Slovakia
+SL	en	SL	Sierra Leone
+SM	en	SM	San Marino
+SN	en	SN	Senegal
+SO	en	SO	Somalia
+SR	en	SR	Suriname
+SS	en	SS	South Sudan
+ST	en	ST	São Tomé & Príncipe
+SV	en	SV	El Salvador
+SX	en	SX	Sint Maarten
+SY	en	SY	Syria
+SZ	en	SZ	Eswatini
+SZ	en	SZ-alt-variant	Swaziland
+TC	en	TC	Turks & Caicos Islands
+TD	en	TD	Chad
+TF	en	TF	French Southern Territories
+TG	en	TG	Togo
+TH	en	TH	Thailand
+TJ	en	TJ	Tajikistan
+TK	en	TK	Tokelau
+TL	en	TL	Timor-Leste
+TL	en	TL-alt-variant	East Timor
+TM	en	TM	Turkmenistan
+TN	en	TN	Tunisia
+TO	en	TO	Tonga
+TR	en	TR	Türkiye
+TR	en	TR-alt-variant	Turkey
+TT	en	TT	Trinidad & Tobago
+TV	en	TV	Tuvalu
+TW	en	TW	Taiwan
+TZ	en	TZ	Tanzania
+UA	en	UA	Ukraine
+UG	en	UG	Uganda
+UM	en	UM	U.S. Outlying Islands
+US	en	US	United States
+US	en	US-alt-short	US
+UY	en	UY	Uruguay
+UZ	en	UZ	Uzbekistan
+VA	en	VA	Vatican City
+VC	en	VC	St. Vincent & Grenadines
+VE	en	VE	Venezuela
+VG	en	VG	British Virgin Islands
+VI	en	VI	U.S. Virgin Islands
+VN	en	VN	Vietnam
+VU	en	VU	Vanuatu
+WF	en	WF	Wallis & Futuna
+WS	en	WS	Samoa
+YE	en	YE	Yemen
+YT	en	YT	Mayotte
+ZA	en	ZA	South Africa
+ZM	en	ZM	Zambia
+ZW	en	ZW	Zimbabwe

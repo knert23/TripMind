@@ -1,0 +1,54 @@
+{
+  "search_parameters": {
+    "currency": "USD",
+    "check_in_date": "2027-06-10",
+    "check_out_date": "2027-06-17",
+    "adults": 2
+  },
+  "properties": [
+    {
+      "id": "fixture-hotel-a1",
+      "name": "Fixture Hotel A1",
+      "type": "hotel",
+      "rating": 4.2,
+      "total_price": {
+        "extracted_price": 179
+      }
+    },
+    {
+      "id": "fixture-hotel-a2",
+      "name": "Fixture Hotel A2",
+      "type": "hotel",
+      "rating": 4.6,
+      "total_price": {
+        "extracted_price": 281
+      }
+    },
+    {
+      "id": "fixture-hotel-nightly",
+      "name": "Fixture Nightly",
+      "type": "hotel",
+      "price_per_night": {
+        "extracted_price": 35
+      }
+    },
+    {
+      "id": "fixture-hotel-shifted",
+      "name": "Fixture Shifted",
+      "type": "hotel",
+      "check_in_date": "2027-06-11",
+      "check_out_date": "2027-06-17",
+      "total_price": {
+        "extracted_price": 120
+      }
+    },
+    {
+      "id": "fixture-hotel-unrated",
+      "name": "Fixture Unrated",
+      "type": "hotel",
+      "total_price": {
+        "extracted_price": 310
+      }
+    }
+  ]
+}
